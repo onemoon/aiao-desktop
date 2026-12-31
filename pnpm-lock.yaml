@@ -163,6 +163,10 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
+  '@aiao/rx-adapter-encrypted': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-encrypted-0.1.0-rc.1.tgz
+  '@aiao/rx-adapter-sqlite-core': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz
+  '@aiao/rx-client-generator': file:vendor/aiao-0.1.0-rc.1/aiao-rx-client-generator-0.1.0-rc.1.tgz
+  '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
   '@babel/core@7': ^7.29.7
   brace-expansion@1: ^1.1.21
   brace-expansion@2: ^2.1.7
@@ -192,56 +196,56 @@ importers:
   .:
     dependencies:
       '@aiao/orbit':
-        specifier: 0.0.33
-        version: 0.0.33(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-orbit-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-orbit-0.1.0-rc.1.tgz(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))
       '@aiao/rx':
-        specifier: 0.0.33
-        version: 0.0.33(vitest@4.1.11)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
       '@aiao/rx-adapter-http':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(rxjs@7.8.2)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-http-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-http-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(rxjs@7.8.2)
       '@aiao/rx-adapter-sqlite-core':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
       '@aiao/rx-adapter-sqlite-wasm':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(comlink@4.4.2)(vitest@4.1.11)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-wasm-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-wasm-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(comlink@4.4.2)(vitest@4.1.11)
       '@aiao/rx-adapter-tauri':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-tauri-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-tauri-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
       '@aiao/rx-angular':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-plugin-graph@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx@0.0.33(vitest@4.1.11))(@aiao/utils@0.0.33)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(ngxtension@7.3.1(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(rxjs@7.8.2)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-angular-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-angular-0.1.0-rc.1.tgz(f5e90a7eb86b2933514da59799e65ef0)
       '@aiao/rx-devtools':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
       '@aiao/rx-i18n':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
       '@aiao/rx-i18n-angular':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-i18n@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-angular-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-angular-0.1.0-rc.1.tgz(@aiao/rx-i18n@file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2)
       '@aiao/rx-plugin-graph':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-graph-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-graph-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
       '@aiao/rx-plugin-history':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
       '@aiao/rx-plugin-querycache':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-sync@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-querycache-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-querycache-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-sync@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-sync-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
       '@aiao/rx-plugin-storage':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-adapter-sqlite-core@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx-devtools@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-storage-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-storage-0.1.0-rc.1.tgz(@aiao/rx-adapter-sqlite-core@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx-devtools@file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
       '@aiao/rx-plugin-sync':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-sync-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-sync-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
       '@aiao/rx-plugin-tree':
-        specifier: 0.0.33
-        version: 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
       '@aiao/utils':
-        specifier: 0.0.33
-        version: 0.0.33
+        specifier: file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
+        version: file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       '@angular/cdk':
         specifier: 22.3.5
         version: 22.3.5(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/forms@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(rxjs@7.8.2)
@@ -531,8 +535,9 @@ importers:
 
 packages:
 
-  '@aiao/orbit@0.0.33':
-    resolution: {integrity: sha512-n08kpXZf8WsdVp8Nn2Rm0edC821xsRScEoZ2OL8HDZyHteb0a6BAvIaosSEcHoFz84dwuBsEKz59dkeR0gSvEQ==}
+  '@aiao/orbit@file:vendor/aiao-0.1.0-rc.1/aiao-orbit-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-+YBu4lYEDHNhju5Jr90RmKJUub3U7Okd2fxL0bQrnU0G47GyHH9tYPbJjd4cw2eOy7o6gsOfejLJ8YsrnuPaPQ==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-orbit-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
       '@angular/core': ^22.3.3
       react: ^19.3.1
@@ -545,25 +550,28 @@ packages:
       vue:
         optional: true
 
-  '@aiao/rx-adapter-encrypted@0.0.33':
-    resolution: {integrity: sha512-Dwh1z5/aUDP/fxkUHxlpGCW9WGc/dyyQilXw59SWfQaaisVHWCpv09gA5EpbdqXAlcC5rZUIijlD7ZAMug/l6Q==}
+  '@aiao/rx-adapter-encrypted@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-encrypted-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-4t2Qv2ZBGcRtgwo8iI+7kyLayoOye3iNsSVENZtx/I/gaVrPUbG5sRkvgGkYNBj2YHfxZK2pVWYTRPH8M1j+Mg==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-encrypted-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
       rxjs: ^7.8.0
 
-  '@aiao/rx-adapter-http@0.0.33':
-    resolution: {integrity: sha512-rV4bqOZm31bAl1qzajIJxmnEdj64CFj1ac/4SyNVey2MCp9/PSVJnOva/JDZq07jHEmeCObiwZYhy5awURZJQQ==}
+  '@aiao/rx-adapter-http@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-http-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-roPWWTB6sIH06XNM/f7YrzZ4rauO7hN1NnEnGWWjOm33wHOuA+k8cv0dlBiPLDZZhGlN4U9xPRSWAsc+PGeHtA==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-http-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
       rxjs: ^7.8.2
 
-  '@aiao/rx-adapter-sqlite-core@0.0.33':
-    resolution: {integrity: sha512-bUgvX+/5eMeGV1i1Zmlh51pcfUu1iSJXmW3keDGdxn1qAdmC7BrWBUzLTQQuWALtqiBhmC9HzM35pqopHybm6g==}
+  '@aiao/rx-adapter-sqlite-core@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-sUd5RxLjgsXQXV6o/cml89iJNFfL3KR0ZHrmcMC25x3k9bJIYXnd6M7xrc03fN/Qrc1xHJTHiEVT2e35ONoyEQ==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
-      '@aiao/rx-plugin-history': ^0.0.33
-      '@aiao/rx-plugin-tree': ^0.0.33
-      '@aiao/rx-test': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
+      '@aiao/rx-plugin-history': ^0.1.0-rc.1
+      '@aiao/rx-plugin-tree': ^0.1.0-rc.1
+      '@aiao/rx-test': ^0.1.0-rc.1
       vitest: 4.1.11
     peerDependenciesMeta:
       '@aiao/rx-plugin-history':
@@ -575,81 +583,92 @@ packages:
       vitest:
         optional: true
 
-  '@aiao/rx-adapter-sqlite-wasm@0.0.33':
-    resolution: {integrity: sha512-RGEuMA/3fa3Q9e8jfWUOX15xPrQz/+vbBM1InG2pXzocyGNfhLIWeAV5R2K3ZLCUtWD17ujNwS4kyXxNeC+YXQ==}
+  '@aiao/rx-adapter-sqlite-wasm@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-wasm-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-5MFxAsYHR5pDwBZn6e/Xl0y6QGAjK26FcxJfK7w6wTXasNn3Lcz9JGoNQeUKeyUaB1dMeyPftpcaJLtOm5CIGg==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-wasm-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
       comlink: ^4.4.2
     peerDependenciesMeta:
       comlink:
         optional: true
 
-  '@aiao/rx-adapter-tauri@0.0.33':
-    resolution: {integrity: sha512-6X3KyejVApWY4CDYllBUrej53NfFYChATY3d5OEszIF4Caj+ouHnk7MokqWk3brgURrcSWf1fgMeq5utzcJrrA==}
+  '@aiao/rx-adapter-tauri@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-tauri-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-JNYKiZ0ZstcJqIPByjhw/dKwFfNk5G9gKfJ7sh9Dnx+pCMBowavx7IgNczorMbFDheN85A+iQ841f7eUaK8M4Q==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-tauri-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
 
-  '@aiao/rx-angular@0.0.33':
-    resolution: {integrity: sha512-5vhSq3mECwe4qQ5gOWAHz0PpPugnZd1B5xroS/bZllLQDJa2c34+pMH8urFlnYNks7NljDHOKd/S3pCbsOxqJA==}
+  '@aiao/rx-angular@file:vendor/aiao-0.1.0-rc.1/aiao-rx-angular-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-gwDrzS4V5d/vuf5/m+bEKzYhRPv9ZHCXh5vIe4p7G9tWIOsvfD6JIVuBkgXC25mOoUYF0KWBQyDlvlFxB6s0LA==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-angular-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
-      '@aiao/rx-plugin-graph': ^0.0.33
-      '@aiao/utils': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
+      '@aiao/rx-plugin-graph': ^0.1.0-rc.1
+      '@aiao/utils': ^0.1.0-rc.1
       '@angular/core': ^22.3.3
       '@angular/platform-browser': ^22.3.3
       ngxtension: ^7.0.1
       rxjs: ^7.8.2
 
-  '@aiao/rx-client-generator@0.0.33':
-    resolution: {integrity: sha512-+DyxFtxa8JScLo2V6p2dMV/gqaje+w3lwoWbYh4VzL4E0iYsVipovwSU9mP3fC1aGH712Qh6KJE9ul1+04lNbA==}
+  '@aiao/rx-client-generator@file:vendor/aiao-0.1.0-rc.1/aiao-rx-client-generator-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-bDbAdBRwkfGD9nRz9TueUmAvZ2IdTCRxUvcL68yK2t2qoZcMux4fM4NSjssmbuIoT5WrWagFgLUyCFdozCqJPQ==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-client-generator-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     hasBin: true
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
 
-  '@aiao/rx-devtools@0.0.33':
-    resolution: {integrity: sha512-V5P9QPJtbjVn6npM/jsoN/clbXvCaeMtreMnhFMvjJ+UWqqUlisKhTV84AT9rxqTmcOyHOjSSUOz9VDBZzQ2eg==}
+  '@aiao/rx-devtools@file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-wjj/zh1758M/7HF9EKmVBSDk9ZO8BH/4HR9VtMuN30zrhld3vXi9kk1P70VZKZFH6DTyRlCd4MDoni/zXLq9eQ==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
       vitest: 4.1.11
     peerDependenciesMeta:
       vitest:
         optional: true
 
-  '@aiao/rx-i18n-angular@0.0.33':
-    resolution: {integrity: sha512-HnVKg1NUUDCxon9ksZ8LFnsb3+V2ETmBAR8ZcIUD1kBla4JC6x9JHAGC2Qx9v3tUbJT2xo5wH0iVaqVwFJny6A==}
+  '@aiao/rx-i18n-angular@file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-angular-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-7yTL9j0tvfq0ltJCVxo+u+eonudF6e9YIupNyj7nLdysdIdHMVYtw03X/0OANCuLJQjM6fW49exRK0mP/ly3SQ==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-angular-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx-i18n': ^0.0.33
+      '@aiao/rx-i18n': ^0.1.0-rc.1
       '@angular/core': ^22.3.3
       rxjs: ^7.8.2
 
-  '@aiao/rx-i18n@0.0.33':
-    resolution: {integrity: sha512-yXcCRHwrfPuIlaWwacSLaJ+r5WM3KU1hQW/fMeIwMK4WQSB9jtapdUYNRiY/WrcbuiWFY9MSdTYpxpXW+7grog==}
+  '@aiao/rx-i18n@file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-4t8Hpbk5imxfP3OBbqIfANjqJPvw20Ie6Ny04eMIySl9amSNfErZhi27KCFN471GuH5hsEU96RGMbDwDQ8BA+Q==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
 
-  '@aiao/rx-plugin-graph@0.0.33':
-    resolution: {integrity: sha512-MtqZnZzf8gJrVj7EGeAx2quHlRjTnnYIaauhzzVGQ5+uLAOVdFt+m8TxV4bm+ypck5aQzj6rXrLcenYOhg8h3w==}
+  '@aiao/rx-plugin-graph@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-graph-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-xQ1TPxM3Xr0F8pTIqXgjwzOWkB09jS9jBdyu5Goy2veiBEvYglpHdx0bJbYfzKWz/ZqbwEIxw4PiCSlM8ng8VQ==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-graph-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
 
-  '@aiao/rx-plugin-history@0.0.33':
-    resolution: {integrity: sha512-e/HT/x88jQILtKbAZoneAu89o5EB1pLrdFQVlaWP7sWMpWJXx57TTO9C9ysrpc88gEMlsDRbvIzso+i0RGvMSA==}
+  '@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-O91JC6xCN8ws5UsYY49o0L3d2W/swBwlzpU3d27zFsM0Ll5cJyqEXRgEt6RtIN9o07STwG12jC10Q3IfpHVirg==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
 
-  '@aiao/rx-plugin-querycache@0.0.33':
-    resolution: {integrity: sha512-sy/sbDiO2KY+rBlRpBX2pbB0RofaDFD3Pb1qhAJf38PPnEvjiiDzqk4Mo/Zef8TOnFWRE1t4piMJF/mjAn5wdw==}
+  '@aiao/rx-plugin-querycache@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-querycache-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-+k1nuuT5WWnP+SzXTidykGNssyH6eJKJvTWO9coVIxXiYm97OuxgKKu6GRLNKycQfLitIEqCGA1EjqGN3rFJsg==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-querycache-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
-      '@aiao/rx-plugin-history': ^0.0.33
-      '@aiao/rx-plugin-sync': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
+      '@aiao/rx-plugin-history': ^0.1.0-rc.1
+      '@aiao/rx-plugin-sync': ^0.1.0-rc.1
 
-  '@aiao/rx-plugin-storage@0.0.33':
-    resolution: {integrity: sha512-/uVf6pIh9HbjE+6RzXmNx6/cTDGhT4AVFso5VmpYbdU/G/jf/noom/xBgxRdtakP+cHSQhbWEbtAL/DZaej8Xg==}
+  '@aiao/rx-plugin-storage@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-storage-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-R9dMApOWLxBb1taIS5ioCI9aiu46ZOdvJqbUJNieTuhesRiG2PYxzubEf6o+PFoFfAzIgO15qiplNC3LqRrP5Q==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-storage-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
-      '@aiao/rx-adapter-sqlite-core': ^0.0.33
-      '@aiao/rx-devtools': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
+      '@aiao/rx-adapter-sqlite-core': ^0.1.0-rc.1
+      '@aiao/rx-devtools': ^0.1.0-rc.1
       vitest: 4.1.11
     peerDependenciesMeta:
       '@aiao/rx-adapter-sqlite-core':
@@ -659,27 +678,31 @@ packages:
       vitest:
         optional: true
 
-  '@aiao/rx-plugin-sync@0.0.33':
-    resolution: {integrity: sha512-c/fdy0SdsYbKXWY+5mrKECATJ6MBEQCl3i+MlW8el0jI16PxjpZzdxNoiKpFeFOKQKeIxcg0N1/gdFK9InCh/A==}
+  '@aiao/rx-plugin-sync@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-sync-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-tDG3JnerBH6Ez/NIzvjRK+dHl5eZYUfd/+qAIDyGr51hmCNYcUL3Cad9nxF/pHsXMy5i0oBxnx2+8moyvxC6Hw==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-sync-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
-      '@aiao/rx-plugin-history': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
+      '@aiao/rx-plugin-history': ^0.1.0-rc.1
 
-  '@aiao/rx-plugin-tree@0.0.33':
-    resolution: {integrity: sha512-Be0vWGDtT4C852zQ+d4bn0nRCSHQBVgsYLSfXHuEFJt2fDyYehhRPI8WwhzBz/4uoqBQfPyPunxg6xMMSYGaLw==}
+  '@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-7rpkv6iRXM7cz1V9w24QUGWQ6Fsl0shCiW6Jri1YKkvYhi+XrrLYIutJQfqbNC4y+BdEzT0/pTdkw2VE6Aa67A==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
-      '@aiao/rx': ^0.0.33
+      '@aiao/rx': ^0.1.0-rc.1
 
-  '@aiao/rx@0.0.33':
-    resolution: {integrity: sha512-0RgHTTnEGAzZ72mNddSGbUoo3nL7ud+k5DbGmz0CaTTTQ/2/q26ze5PtVBcexevYbem60OSwpGtRCk8Vtre0FQ==}
+  '@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-e6CpkDmQmaWfrvdVN7Dle3+B68GdpoyNeVNwLRSSrDVYODSByWOvdMz/xz7PXxus/eOe2CkU2DDY2jzgdovUYw==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
     peerDependencies:
       vitest: 4.1.11
     peerDependenciesMeta:
       vitest:
         optional: true
 
-  '@aiao/utils@0.0.33':
-    resolution: {integrity: sha512-kLswQgkl/r37WUuEiu8ZaGdnNzH7aXIgq1MFdK7pk8N3EkgCGGJkqHYcrQe2Kmch6svXwsSJ6fo00YcNqLUTRA==}
+  '@aiao/utils@file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz':
+    resolution: {integrity: sha512-hOCz1uY3sKEfQxogy3kS+Rp6s74Nls8SwLd7yUg3Wkt7AwYQSfncO3I3QIpN6C2Z1Mz+WL2sGXnZvgztEBkQCw==, tarball: file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz}
+    version: 0.1.0-rc.1
 
   '@ampproject/remapping@2.3.0':
     resolution: {integrity: sha512-30iZtAPgz+LTIYoeivqYo853f02jBYSd5uGnGpkFV0M3xOt9aN73erkgYAmZU43x4VfqcnLxW9Kpg3R5LC4YYw==}
@@ -6725,37 +6748,37 @@ packages:
 
 snapshots:
 
-  '@aiao/orbit@0.0.33(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))':
+  '@aiao/orbit@file:vendor/aiao-0.1.0-rc.1/aiao-orbit-0.1.0-rc.1.tgz(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))':
     optionalDependencies:
       '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)
 
-  '@aiao/rx-adapter-encrypted@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(rxjs@7.8.2)':
+  '@aiao/rx-adapter-encrypted@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-encrypted-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(rxjs@7.8.2)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
       rxjs: 7.8.2
 
-  '@aiao/rx-adapter-http@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(rxjs@7.8.2)':
+  '@aiao/rx-adapter-http@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-http-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(rxjs@7.8.2)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
       rxjs: 7.8.2
 
-  '@aiao/rx-adapter-sqlite-core@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)':
+  '@aiao/rx-adapter-sqlite-core@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/rx-adapter-encrypted': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(rxjs@7.8.2)
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/rx-adapter-encrypted': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-encrypted-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(rxjs@7.8.2)
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       comlink: 4.4.2
       rxjs: 7.8.2
     optionalDependencies:
-      '@aiao/rx-plugin-history': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
-      '@aiao/rx-plugin-tree': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
+      '@aiao/rx-plugin-history': file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
+      '@aiao/rx-plugin-tree': file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
       vitest: 4.1.11(@types/node@26.6.12)(@vitest/coverage-v8@4.1.11)(happy-dom@21.0.4)(jsdom@31.3.0(@napi-rs/canvas@1.2.1))(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.104.1)(sass@1.108.2)(yaml@2.9.0))
 
-  '@aiao/rx-adapter-sqlite-wasm@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(comlink@4.4.2)(vitest@4.1.11)':
+  '@aiao/rx-adapter-sqlite-wasm@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-wasm-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(comlink@4.4.2)(vitest@4.1.11)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/rx-adapter-sqlite-core': 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/rx-adapter-sqlite-core': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       '@subframe7536/sqlite-wasm': 1.3.1
     optionalDependencies:
       comlink: 4.4.2
@@ -6765,60 +6788,60 @@ snapshots:
       - '@aiao/rx-test'
       - vitest
 
-  '@aiao/rx-adapter-tauri@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)':
+  '@aiao/rx-adapter-tauri@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-tauri-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/rx-adapter-sqlite-core': 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/rx-adapter-sqlite-core': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
     transitivePeerDependencies:
       - '@aiao/rx-plugin-history'
       - '@aiao/rx-plugin-tree'
       - '@aiao/rx-test'
       - vitest
 
-  '@aiao/rx-angular@0.0.33(@aiao/rx-plugin-graph@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx@0.0.33(vitest@4.1.11))(@aiao/utils@0.0.33)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(ngxtension@7.3.1(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(rxjs@7.8.2)':
+  '@aiao/rx-angular@file:vendor/aiao-0.1.0-rc.1/aiao-rx-angular-0.1.0-rc.1.tgz(f5e90a7eb86b2933514da59799e65ef0)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/rx-plugin-graph': 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/rx-plugin-graph': file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-graph-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)
       '@angular/platform-browser': 22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))
       ngxtension: 7.3.1(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2)
       rxjs: 7.8.2
       tslib: 2.9.1
 
-  '@aiao/rx-client-generator@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))':
+  '@aiao/rx-client-generator@file:vendor/aiao-0.1.0-rc.1/aiao-rx-client-generator-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       glob: 14.0.9
       jiti: 2.7.0
       ts-morph: 28.0.0
 
-  '@aiao/rx-devtools@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)':
+  '@aiao/rx-devtools@file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
     optionalDependencies:
       vitest: 4.1.11(@types/node@26.6.12)(@vitest/coverage-v8@4.1.11)(happy-dom@21.0.4)(jsdom@31.3.0(@napi-rs/canvas@1.2.1))(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.104.1)(sass@1.108.2)(yaml@2.9.0))
 
-  '@aiao/rx-i18n-angular@0.0.33(@aiao/rx-i18n@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2)':
+  '@aiao/rx-i18n-angular@file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-angular-0.1.0-rc.1.tgz(@aiao/rx-i18n@file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2)':
     dependencies:
-      '@aiao/rx-i18n': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
+      '@aiao/rx-i18n': file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
       '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)
       rxjs: 7.8.2
       tslib: 2.9.1
 
-  '@aiao/rx-i18n@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))':
+  '@aiao/rx-i18n@file:vendor/aiao-0.1.0-rc.1/aiao-rx-i18n-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
       intl-messageformat: 12.2.1
       rxjs: 7.8.2
 
-  '@aiao/rx-plugin-graph@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)':
+  '@aiao/rx-plugin-graph@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-graph-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/rx-adapter-sqlite-core': 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
-      '@aiao/rx-client-generator': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/rx-adapter-sqlite-core': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
+      '@aiao/rx-client-generator': file:vendor/aiao-0.1.0-rc.1/aiao-rx-client-generator-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       rxjs: 7.8.2
     transitivePeerDependencies:
       - '@aiao/rx-plugin-history'
@@ -6826,54 +6849,54 @@ snapshots:
       - '@aiao/rx-test'
       - vitest
 
-  '@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))':
+  '@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       rxjs: 7.8.2
 
-  '@aiao/rx-plugin-querycache@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-sync@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))':
+  '@aiao/rx-plugin-querycache@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-querycache-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-sync@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-sync-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/rx-plugin-history': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
-      '@aiao/rx-plugin-sync': 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/rx-plugin-history': file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
+      '@aiao/rx-plugin-sync': file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-sync-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       rxjs: 7.8.2
 
-  '@aiao/rx-plugin-storage@0.0.33(@aiao/rx-adapter-sqlite-core@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx-devtools@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)':
+  '@aiao/rx-plugin-storage@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-storage-0.1.0-rc.1.tgz(@aiao/rx-adapter-sqlite-core@file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx-devtools@file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       rxjs: 7.8.2
     optionalDependencies:
-      '@aiao/rx-adapter-sqlite-core': 0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
-      '@aiao/rx-devtools': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))(vitest@4.1.11)
+      '@aiao/rx-adapter-sqlite-core': file:vendor/aiao-0.1.0-rc.1/aiao-rx-adapter-sqlite-core-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
+      '@aiao/rx-devtools': file:vendor/aiao-0.1.0-rc.1/aiao-rx-devtools-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))(vitest@4.1.11)
       vitest: 4.1.11(@types/node@26.6.12)(@vitest/coverage-v8@4.1.11)(happy-dom@21.0.4)(jsdom@31.3.0(@napi-rs/canvas@1.2.1))(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.104.1)(sass@1.108.2)(yaml@2.9.0))
 
-  '@aiao/rx-plugin-sync@0.0.33(@aiao/rx-plugin-history@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11)))(@aiao/rx@0.0.33(vitest@4.1.11))':
+  '@aiao/rx-plugin-sync@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-sync-0.1.0-rc.1.tgz(@aiao/rx-plugin-history@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)))(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/rx-plugin-history': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/rx-plugin-history': file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-history-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       rxjs: 7.8.2
 
-  '@aiao/rx-plugin-tree@0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))':
+  '@aiao/rx-plugin-tree@file:vendor/aiao-0.1.0-rc.1/aiao-rx-plugin-tree-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))':
     dependencies:
-      '@aiao/rx': 0.0.33(vitest@4.1.11)
-      '@aiao/rx-client-generator': 0.0.33(@aiao/rx@0.0.33(vitest@4.1.11))
-      '@aiao/utils': 0.0.33
+      '@aiao/rx': file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)
+      '@aiao/rx-client-generator': file:vendor/aiao-0.1.0-rc.1/aiao-rx-client-generator-0.1.0-rc.1.tgz(@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11))
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       rxjs: 7.8.2
 
-  '@aiao/rx@0.0.33(vitest@4.1.11)':
+  '@aiao/rx@file:vendor/aiao-0.1.0-rc.1/aiao-rx-0.1.0-rc.1.tgz(vitest@4.1.11)':
     dependencies:
-      '@aiao/utils': 0.0.33
+      '@aiao/utils': file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz
       rxjs: 7.8.2
       type-fest: 5.10.0
       uuid: 14.0.3
     optionalDependencies:
       vitest: 4.1.11(@types/node@26.6.12)(@vitest/coverage-v8@4.1.11)(happy-dom@21.0.4)(jsdom@31.3.0(@napi-rs/canvas@1.2.1))(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.104.1)(sass@1.108.2)(yaml@2.9.0))
 
-  '@aiao/utils@0.0.33':
+  '@aiao/utils@file:vendor/aiao-0.1.0-rc.1/aiao-utils-0.1.0-rc.1.tgz':
     dependencies:
       fastest-levenshtein: 1.0.16
       rxjs: 7.8.2
